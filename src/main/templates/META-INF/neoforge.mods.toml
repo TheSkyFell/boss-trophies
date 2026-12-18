@@ -1,0 +1,29 @@
+modLoader="javafml"
+loaderVersion="${loader_version_range}"
+license="${mod_license}"
+issueTrackerURL="https://github.com/TheSkyFell/boss-trophies/issues"
+
+[[mods]]
+modId="${mod_id}"
+version="${mod_version}"
+displayName="${mod_name}"
+displayURL="https://github.com/TheSkyFell/boss-trophies"
+authors="${mod_authors}"
+credits="Made for the Create: Mint & Machine modpack"
+description='''
+Bosses drop a trophy of themselves: a small stand with a little model of the boss, drawn the way a mob spawner draws its mob. Which bosses drop one is a tag, #boss_trophies:drops_trophy (the vanilla bosses and those of several boss mods out of the box). Boss edit files (data/<namespace>/boss_trophies/boss_edits/*.json) give any mob a boss bar like the Wither's, more health and a set experience drop.
+'''
+
+[[dependencies.${mod_id}]]
+    modId="neoforge"
+    type="required"
+    versionRange="${neo_version_range}"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="minecraft"
+    type="required"
+    versionRange="${minecraft_version_range}"
+    ordering="NONE"
+    side="BOTH"

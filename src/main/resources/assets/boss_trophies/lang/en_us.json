@@ -1,0 +1,6 @@
+{
+  "itemGroup.boss_trophies": "Boss Trophies",
+  "block.boss_trophies.boss_trophy": "Boss Trophy",
+  "item.boss_trophies.boss_trophy.named": "%s Trophy",
+  "item.boss_trophies.boss_trophy.missing": "Its boss (%s) isn't in this game"
+}
