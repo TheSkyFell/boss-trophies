@@ -29,16 +29,22 @@ public final class TrophyContent {
             DeferredRegister.create(Registries.BLOCK_ENTITY_TYPE, ID);
     private static final DeferredRegister.DataComponents COMPONENTS =
             DeferredRegister.createDataComponents(Registries.DATA_COMPONENT_TYPE, ID);
-    private static final DeferredRegister<CreativeModeTab> TABS = DeferredRegister.create(Registries.CREATIVE_MODE_TAB, ID);
+    private static final DeferredRegister<CreativeModeTab> TABS =
+            DeferredRegister.create(Registries.CREATIVE_MODE_TAB, ID);
 
     /** Which boss a Boss Trophy shows (an entity type id). */
     public static final DeferredHolder<DataComponentType<?>, DataComponentType<ResourceLocation>> TROPHY_OF =
             COMPONENTS.registerComponentType("trophy_of",
                     b -> b.persistent(ResourceLocation.CODEC).networkSynchronized(ResourceLocation.STREAM_CODEC));
 
-    public static final DeferredBlock<BossTrophyBlock> BOSS_TROPHY = BLOCKS.register("boss_trophy",
-            () -> new BossTrophyBlock(BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_BLACK).strength(3.0f, 1200.0f)
-                    .sound(SoundType.STONE).requiresCorrectToolForDrops().noOcclusion()));
+    public static final DeferredBlock<BossTrophyBlock> BOSS_TROPHY = BLOCKS.register(
+            "boss_trophy",
+            () -> new BossTrophyBlock(BlockBehaviour.Properties.of()
+                    .mapColor(MapColor.COLOR_BLACK)
+                    .strength(3.0f, 1200.0f)
+                    .sound(SoundType.STONE)
+                    .requiresCorrectToolForDrops()
+                    .noOcclusion()));
     public static final DeferredItem<BossTrophyItem> BOSS_TROPHY_ITEM = ITEMS.register("boss_trophy",
             () -> new BossTrophyItem(BOSS_TROPHY.get(), new Item.Properties().stacksTo(16).rarity(Rarity.EPIC)
                     .fireResistant()));

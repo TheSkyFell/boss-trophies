@@ -2,6 +2,7 @@ package com.mintmachine.bosstrophies;
 
 import org.slf4j.Logger;
 
+import com.mintmachine.bosstrophies.client.BossTrophiesClient;
 import com.mintmachine.bosstrophies.edits.BossEdits;
 import com.mojang.logging.LogUtils;
 
@@ -25,7 +26,7 @@ public final class BossTrophiesMod {
         BossTrophies.register(NeoForge.EVENT_BUS);
         BossEdits.register();
         if (FMLEnvironment.dist == Dist.CLIENT) {
-            com.mintmachine.bosstrophies.client.BossTrophiesClient.register(modBus);
+            BossTrophiesClient.register(modBus);
         }
     }
 }

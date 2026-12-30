@@ -72,7 +72,10 @@ final class TrophyFigure {
             dispatcher.render(entity, 0.0, 0.0, 0.0, 0.0f, partialTick, ps, buffers, light);
         } catch (Throwable t) {
             BROKEN.add(entity.getType());
-            LOGGER.warn("[Boss Trophies] Can't draw a {} on its trophy; it is left off", EntityType.getKey(entity.getType()), t);
+            LOGGER.warn(
+                    "[Boss Trophies] Can't draw a {} on its trophy; it is left off",
+                    EntityType.getKey(entity.getType()),
+                    t);
         }
         ps.popPose();
     }

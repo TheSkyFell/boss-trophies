@@ -80,7 +80,9 @@ public final class BossEdits extends SimpleJsonResourceReloadListener {
                         BossTrophiesMod.LOG.warn("[Boss Trophies] boss edit {}: no entity {}", f.getKey(), id);
                         continue;
                     }
-                    out.put(BuiltInRegistries.ENTITY_TYPE.get(rl), new Applied(edit.maxHealth(), edit.experience(), edit.bar()));
+                    out.put(
+                            BuiltInRegistries.ENTITY_TYPE.get(rl),
+                            new Applied(edit.maxHealth(), edit.experience(), edit.bar()));
                     names.add(id);
                 }
             } catch (Exception ex) {

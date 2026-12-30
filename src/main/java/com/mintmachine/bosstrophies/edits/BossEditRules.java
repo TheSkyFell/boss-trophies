@@ -23,7 +23,8 @@ import com.google.gson.JsonObject;
  */
 public final class BossEditRules {
     public static final Set<String> COLORS = Set.of("pink", "blue", "red", "green", "yellow", "purple", "white");
-    public static final Set<String> OVERLAYS = Set.of("progress", "notched_6", "notched_10", "notched_12", "notched_20");
+    public static final Set<String> OVERLAYS =
+            Set.of("progress", "notched_6", "notched_10", "notched_12", "notched_20");
 
     private BossEditRules() {}
 

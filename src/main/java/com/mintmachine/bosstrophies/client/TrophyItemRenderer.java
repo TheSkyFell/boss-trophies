@@ -17,6 +17,7 @@ import net.minecraft.world.item.ItemDisplayContext;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.HorizontalDirectionalBlock;
+import net.neoforged.neoforge.client.model.data.ModelData;
 
 /** A boss trophy item: its stand and the boss's little model (the stand alone outside a world). */
 final class TrophyItemRenderer extends BlockEntityWithoutLevelRenderer {
@@ -33,7 +34,7 @@ final class TrophyItemRenderer extends BlockEntityWithoutLevelRenderer {
         Minecraft mc = Minecraft.getInstance();
         mc.getBlockRenderer().renderSingleBlock(TrophyContent.BOSS_TROPHY.get().defaultBlockState()
                 .setValue(HorizontalDirectionalBlock.FACING, Direction.NORTH), ps, buffers, light, overlay,
-                net.neoforged.neoforge.client.model.data.ModelData.EMPTY, null);
+                ModelData.EMPTY, null);
         EntityType<?> type = BossTrophyItem.bossOf(stack);
         Level level = mc.level;
         if (type == null || level == null) {
@@ -45,7 +46,13 @@ final class TrophyItemRenderer extends BlockEntityWithoutLevelRenderer {
         }
         Entity entity = displays.computeIfAbsent(type, t -> TrophyFigure.make(t, level));
         if (entity != null) {
-            TrophyFigure.draw(entity, Direction.NORTH.toYRot(), mc.getTimer().getGameTimeDeltaPartialTick(false), ps, buffers, light);
+            TrophyFigure.draw(
+                    entity,
+                    Direction.NORTH.toYRot(),
+                    mc.getTimer().getGameTimeDeltaPartialTick(false),
+                    ps,
+                    buffers,
+                    light);
         }
     }
 }

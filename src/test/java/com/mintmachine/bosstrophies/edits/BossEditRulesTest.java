@@ -18,8 +18,11 @@ class BossEditRulesTest {
 
     @Test
     void readsAFullFile() {
-        var e = BossEditRules.parse("t", json("{'requires_mods':['friendsandfoes'],'entity':'friendsandfoes:wildfire',"
-                + "'max_health':250,'experience':500,'boss_bar':{'color':'Yellow','overlay':'notched_10','range':48}}"));
+        var e = BossEditRules.parse(
+                "t",
+                json(
+                        "{'requires_mods':['friendsandfoes'],'entity':'friendsandfoes:wildfire',"
+                            + "'max_health':250,'experience':500,'boss_bar':{'color':'Yellow','overlay':'notched_10','range':48}}"));
         assertEquals(List.of("friendsandfoes:wildfire"), e.entities());
         assertEquals(List.of("friendsandfoes"), e.requiresMods());
         assertEquals(250.0, e.maxHealth());
@@ -41,8 +44,12 @@ class BossEditRulesTest {
     @Test
     void rejectsBadValues() {
         assertThrows(IllegalArgumentException.class, () -> BossEditRules.parse("t", json("{'max_health':10}")));
-        assertThrows(IllegalArgumentException.class, () -> BossEditRules.parse("t", json("{'entity':'a:b','max_health':0}")));
-        assertThrows(IllegalArgumentException.class, () -> BossEditRules.parse("t", json("{'entity':'a:b','experience':-5}")));
+        assertThrows(
+                IllegalArgumentException.class,
+                () -> BossEditRules.parse("t", json("{'entity':'a:b','max_health':0}")));
+        assertThrows(
+                IllegalArgumentException.class,
+                () -> BossEditRules.parse("t", json("{'entity':'a:b','experience':-5}")));
         assertThrows(IllegalArgumentException.class,
                 () -> BossEditRules.parse("t", json("{'entity':'a:b','boss_bar':{'color':'orange'}}")));
         assertThrows(IllegalArgumentException.class,
