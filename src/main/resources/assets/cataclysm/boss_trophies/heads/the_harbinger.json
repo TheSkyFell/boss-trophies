@@ -1,0 +1,8 @@
+{
+  "parts": [
+    "main_head"
+  ],
+  "texture": "cataclysm:textures/entity/harbinger/the_harbinger.png",
+  "glow": "cataclysm:textures/entity/harbinger/the_harbinger_layer.png",
+  "size": 0.8
+}

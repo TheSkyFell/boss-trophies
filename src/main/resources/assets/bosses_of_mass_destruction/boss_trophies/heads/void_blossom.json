@@ -1,0 +1,15 @@
+{
+  "geckolib": "bosses_of_mass_destruction:geo/void_blossom.geo.json",
+  "parts": [
+    "Flower"
+  ],
+  "texture": "bosses_of_mass_destruction:textures/entity/void_blossom.png",
+  "size": 1.3,
+  "worn_offset": [
+    0,
+    0.38,
+    0
+  ],
+  "icon": 1.15,
+  "covers": false
+}

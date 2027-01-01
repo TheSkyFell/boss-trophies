@@ -1,0 +1,9 @@
+{
+  "layer": "minecraft:player_slim#main",
+  "parts": [
+    "head",
+    "hat"
+  ],
+  "viewer_skin": true,
+  "tint": 10475696
+}

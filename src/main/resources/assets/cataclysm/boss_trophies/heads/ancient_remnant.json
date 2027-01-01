@@ -1,0 +1,12 @@
+{
+  "layer": "cataclysm:ancient_remnant_model#main",
+  "texture": "cataclysm:textures/entity/ancient_remnant/ancient_remnant.png",
+  "glow": "cataclysm:textures/entity/ancient_remnant/ancient_remnant_layer.png",
+  "size": 1.2,
+  "offset": [
+    0,
+    -0.25,
+    0
+  ],
+  "icon": 1.15
+}

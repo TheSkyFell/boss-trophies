@@ -1,0 +1,7 @@
+{
+  "layer": "cataclysm:netherite_monstrosity_model#main",
+  "texture": "cataclysm:textures/entity/monstrosity/netherite_monstrosity.png",
+  "glow": "cataclysm:textures/entity/monstrosity/netherite_monstrosity_layer.png",
+  "size": 1.2,
+  "icon": 1.15
+}

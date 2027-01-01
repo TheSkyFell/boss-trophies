@@ -1,0 +1,9 @@
+{
+  "geckolib": "bosses_of_mass_destruction:geo/obsidilith.geo.json",
+  "parts": [
+    "root"
+  ],
+  "texture": "bosses_of_mass_destruction:textures/entity/obsidilith.png",
+  "size": 0.9,
+  "worn": 1.0
+}

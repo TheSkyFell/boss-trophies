@@ -1,0 +1,7 @@
+{
+  "layer": "minecraft:ender_dragon#main",
+  "texture": "minecraft:textures/entity/enderdragon/dragon.png",
+  "glow": "minecraft:textures/entity/enderdragon/dragon_eyes.png",
+  "size": 1.1,
+  "icon": 1.1
+}

@@ -1,0 +1,6 @@
+{
+  "geckolib": "block_factorys_bosses:geo/entity/knight_boss.geo.json",
+  "texture": "block_factorys_bosses:textures/entity/knight_boss.png",
+  "glow": "block_factorys_bosses:textures/entity/knight_boss_emissive.png",
+  "size": 0.8
+}

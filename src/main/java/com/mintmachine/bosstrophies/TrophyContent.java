@@ -41,9 +41,8 @@ public final class TrophyContent {
             "boss_trophy",
             () -> new BossTrophyBlock(BlockBehaviour.Properties.of()
                     .mapColor(MapColor.COLOR_BLACK)
-                    .strength(3.0f, 1200.0f)
-                    .sound(SoundType.STONE)
-                    .requiresCorrectToolForDrops()
+                    .strength(1.0f, 1200.0f)
+                    .sound(SoundType.BONE_BLOCK)
                     .noOcclusion()));
     public static final DeferredItem<BossTrophyItem> BOSS_TROPHY_ITEM = ITEMS.register("boss_trophy",
             () -> new BossTrophyItem(BOSS_TROPHY.get(), new Item.Properties().stacksTo(16).rarity(Rarity.EPIC)

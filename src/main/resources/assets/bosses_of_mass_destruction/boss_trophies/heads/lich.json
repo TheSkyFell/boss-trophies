@@ -1,0 +1,13 @@
+{
+  "geckolib": "bosses_of_mass_destruction:geo/lich.geo.json",
+  "parts": [
+    "headBase"
+  ],
+  "texture": "bosses_of_mass_destruction:textures/entity/lich.png",
+  "size": 0.85,
+  "worn_offset": [
+    0,
+    -0.1,
+    0
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "parts": [
+    "helmet"
+  ],
+  "texture": "cataclysm:textures/entity/ender_guardian.png",
+  "glow": "cataclysm:textures/entity/ender_guardian_layer.png",
+  "size": 0.8
+}

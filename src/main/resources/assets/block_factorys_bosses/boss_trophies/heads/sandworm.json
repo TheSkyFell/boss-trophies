@@ -1,0 +1,6 @@
+{
+  "geckolib": "block_factorys_bosses:geo/entity/sandworm.geo.json",
+  "texture": "block_factorys_bosses:textures/entity/sandworm.png",
+  "size": 1.0,
+  "worn": 1.0
+}

@@ -1,0 +1,9 @@
+{
+  "geckolib": "block_factorys_bosses:geo/entity/dragon_phase1.geo.json",
+  "parts": [
+    "head_rot"
+  ],
+  "texture": "block_factorys_bosses:textures/entity/dragon_phase1.png",
+  "glow": "block_factorys_bosses:textures/entity/dragon_phase1_emissive.png",
+  "size": 1.4
+}

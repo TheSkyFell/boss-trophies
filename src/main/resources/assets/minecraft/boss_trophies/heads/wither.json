@@ -1,0 +1,7 @@
+{
+  "layer": "minecraft:wither#main",
+  "parts": [
+    "center_head"
+  ],
+  "texture": "minecraft:textures/entity/wither/wither.png"
+}

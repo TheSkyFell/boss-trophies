@@ -19,6 +19,8 @@ import net.neoforged.neoforge.common.NeoForge;
 @Mod(BossTrophiesMod.MOD_ID)
 public final class BossTrophiesMod {
     public static final String MOD_ID = "boss_trophies";
+    /** The mod with the hat slot. */
+    public static final String ACCESSORIES = "accessories";
     public static final Logger LOG = LogUtils.getLogger();
 
     public BossTrophiesMod(IEventBus modBus) {

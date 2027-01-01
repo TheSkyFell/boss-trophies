@@ -38,7 +38,9 @@ repositories {
 }
 
 dependencies {
-    // No compile-time dependency on any boss mod: bosses are named by id in data files and tags.
+    // Bosses are named by id in data files and tags. Only the model libraries their heads come from and the mod with
+    // the hat slot are called; these are stand-ins for their classes, and the real mods provide them in game.
+    compileOnly project(':stubs')
     testImplementation platform('org.junit:junit-bom:5.11.4')
     testImplementation 'org.junit.jupiter:junit-jupiter'
     testImplementation 'com.google.code.gson:gson:2.11.0'

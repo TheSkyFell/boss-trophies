@@ -2,24 +2,24 @@
   "parent": "builtin/entity",
   "gui_light": "side",
   "textures": {
-    "particle": "minecraft:block/gold_block"
+    "particle": "minecraft:block/bone_block_side"
   },
   "display": {
     "gui": {
       "rotation": [
-        30,
-        225,
+        0,
+        0,
         0
       ],
       "translation": [
         0,
-        -0.5,
+        0,
         0
       ],
       "scale": [
-        0.6,
-        0.6,
-        0.6
+        1,
+        1,
+        1
       ]
     },
     "ground": {
@@ -34,9 +34,9 @@
         0
       ],
       "scale": [
-        0.24,
-        0.24,
-        0.24
+        0.5,
+        0.5,
+        0.5
       ]
     },
     "fixed": {
@@ -47,19 +47,19 @@
       ],
       "translation": [
         0,
-        -1,
+        4,
         0
       ],
       "scale": [
-        0.54,
-        0.54,
-        0.54
+        1,
+        1,
+        1
       ]
     },
     "head": {
       "rotation": [
         0,
-        180,
+        0,
         0
       ],
       "translation": [
@@ -68,43 +68,43 @@
         0
       ],
       "scale": [
-        0.96,
-        0.96,
-        0.96
+        1.6,
+        1.6,
+        1.6
       ]
     },
     "thirdperson_righthand": {
       "rotation": [
-        75,
+        45,
         45,
         0
       ],
       "translation": [
         0,
-        2.5,
+        3,
         0
       ],
       "scale": [
-        0.36,
-        0.36,
-        0.36
+        0.5,
+        0.5,
+        0.5
       ]
     },
     "thirdperson_lefthand": {
       "rotation": [
-        75,
+        45,
         45,
         0
       ],
       "translation": [
         0,
-        2.5,
+        3,
         0
       ],
       "scale": [
-        0.36,
-        0.36,
-        0.36
+        0.5,
+        0.5,
+        0.5
       ]
     },
     "firstperson_righthand": {
@@ -115,13 +115,13 @@
       ],
       "translation": [
         0,
-        0,
+        3,
         0
       ],
       "scale": [
-        0.384,
-        0.384,
-        0.384
+        0.5,
+        0.5,
+        0.5
       ]
     },
     "firstperson_lefthand": {
@@ -132,13 +132,13 @@
       ],
       "translation": [
         0,
-        0,
+        3,
         0
       ],
       "scale": [
-        0.384,
-        0.384,
-        0.384
+        0.5,
+        0.5,
+        0.5
       ]
     }
   }

@@ -1,0 +1,7 @@
+{
+  "layer": "minecraft:warden#main",
+  "texture": "minecraft:textures/entity/warden/warden.png",
+  "glow": "minecraft:textures/entity/warden/warden_bioluminescent_layer.png",
+  "size": 1.5,
+  "icon": 1.3
+}

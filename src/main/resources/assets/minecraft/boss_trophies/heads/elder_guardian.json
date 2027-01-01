@@ -1,0 +1,14 @@
+{
+  "layer": "minecraft:elder_guardian#main",
+  "hide": [
+    "tail0"
+  ],
+  "texture": "minecraft:textures/entity/guardian_elder.png",
+  "size": 1.1,
+  "icon": 1.15,
+  "worn_offset": [
+    0,
+    -0.15,
+    0
+  ]
+}

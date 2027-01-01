@@ -1,0 +1,8 @@
+{
+  "geckolib": "block_factorys_bosses:geo/entity/yeti_boss.geo.json",
+  "parts": [
+    "CTR_head"
+  ],
+  "texture": "block_factorys_bosses:textures/entity/yeti_boss.png",
+  "size": 1.2
+}

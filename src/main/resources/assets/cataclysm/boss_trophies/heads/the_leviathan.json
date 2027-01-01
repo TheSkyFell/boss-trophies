@@ -1,0 +1,9 @@
+{
+  "parts": [
+    "Head"
+  ],
+  "texture": "cataclysm:textures/entity/leviathan/the_leviathan.png",
+  "glow": "cataclysm:textures/entity/leviathan/the_leviathan_layer.png",
+  "size": 1.0,
+  "worn": 1.0
+}

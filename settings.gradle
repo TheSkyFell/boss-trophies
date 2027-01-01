@@ -9,3 +9,6 @@ plugins {
 }
 
 rootProject.name = 'boss-trophies'
+
+// Compile-only copies of the other mods' classes this mod calls (never packaged)
+include 'stubs'

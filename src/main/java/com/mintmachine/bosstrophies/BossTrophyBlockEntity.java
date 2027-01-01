@@ -17,9 +17,6 @@ import net.minecraft.world.level.block.state.BlockState;
 public class BossTrophyBlockEntity extends BlockEntity {
     @Nullable
     private ResourceLocation boss;
-    /** Client only: the little model's entity, made when first drawn. */
-    @Nullable
-    public Object display;
 
     public BossTrophyBlockEntity(BlockPos pos, BlockState state) {
         super(TrophyContent.BOSS_TROPHY_BE.get(), pos, state);
@@ -41,11 +38,7 @@ public class BossTrophyBlockEntity extends BlockEntity {
     @Override
     protected void loadAdditional(CompoundTag tag, HolderLookup.Provider registries) {
         super.loadAdditional(tag, registries);
-        ResourceLocation was = boss;
         boss = tag.contains("boss") ? ResourceLocation.tryParse(tag.getString("boss")) : null;
-        if (was == null ? boss != null : !was.equals(boss)) {
-            display = null;
-        }
     }
 
     @Override
@@ -62,7 +55,6 @@ public class BossTrophyBlockEntity extends BlockEntity {
     protected void applyImplicitComponents(DataComponentInput input) {
         super.applyImplicitComponents(input);
         boss = input.get(TrophyContent.TROPHY_OF.get());
-        display = null;
     }
 
     @Override

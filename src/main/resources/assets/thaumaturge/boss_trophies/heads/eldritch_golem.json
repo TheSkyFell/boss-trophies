@@ -1,0 +1,8 @@
+{
+  "layer": "thaumaturge:eldritch_golem#main",
+  "parts": [
+    "head_shell"
+  ],
+  "texture": "thaumaturge:textures/entity/eldritch_golem.png",
+  "size": 0.7
+}

@@ -1,0 +1,11 @@
+{
+  "geckolib": "ars_nouveau:geo/wilden_chimera.geo.json",
+  "texture": "ars_nouveau:textures/entity/wilden_chimera.png",
+  "size": 1.05,
+  "offset": [
+    0,
+    -0.15,
+    0
+  ],
+  "icon": 1.1
+}

@@ -3,45 +3,44 @@ package com.mintmachine.bosstrophies.client;
 import com.mintmachine.bosstrophies.BossTrophyBlock;
 import com.mintmachine.bosstrophies.BossTrophyBlockEntity;
 import com.mojang.blaze3d.vertex.PoseStack;
+import com.mojang.math.Axis;
 
 import net.minecraft.client.renderer.MultiBufferSource;
 import net.minecraft.client.renderer.blockentity.BlockEntityRenderer;
 import net.minecraft.client.renderer.blockentity.BlockEntityRendererProvider;
-import net.minecraft.core.registries.BuiltInRegistries;
-import net.minecraft.resources.ResourceLocation;
-import net.minecraft.world.entity.Entity;
-import net.minecraft.world.entity.EntityType;
+import net.minecraft.client.renderer.texture.OverlayTexture;
+import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.phys.AABB;
 
-/** A placed boss trophy's little model (the stand is its block model). */
+/** A placed boss trophy: the head on the floor, or with its back against a wall. */
 final class TrophyRenderer implements BlockEntityRenderer<BossTrophyBlockEntity> {
+    /** Horns and jaws may reach out of the block. */
+    private static final double REACH = 1.0;
+
     TrophyRenderer(BlockEntityRendererProvider.Context ctx) {}
 
     @Override
     public void render(BossTrophyBlockEntity be, float partialTick, PoseStack ps, MultiBufferSource buffers, int light,
             int overlay) {
-        ResourceLocation id = be.boss();
-        if (id == null || be.getLevel() == null) {
-            return;
-        }
-        Entity entity = be.display instanceof Entity e && e.level() == be.getLevel() ? e : null;
-        if (entity == null) {
-            EntityType<?> type = BuiltInRegistries.ENTITY_TYPE.getOptional(id).orElse(null);
-            if (type == null) {
-                return;
+        HeadMesh head = BossHeads.INSTANCE.get(be.boss());
+        BlockState state = be.getBlockState();
+        ps.pushPose();
+        ps.translate(0.5f, 0.0f, 0.5f);
+        ps.mulPose(Axis.YP.rotationDegrees(180.0f - BossTrophyBlock.yaw(state)));
+        if (head.isEmpty()) {
+            TrophyPlate.draw(ps, buffers, light);
+        } else {
+            if (state.getValue(BossTrophyBlock.WALL)) {
+                float middle = (head.min().y + head.max().y) / 2.0f;
+                ps.translate(0.0f, Math.max(0.5f - middle, 0.0f), 0.5f - head.max().z);
             }
-            entity = TrophyFigure.make(type, be.getLevel());
-            be.display = entity;
-            if (entity == null) {
-                return;
-            }
+            head.draw(ps, buffers, light, OverlayTexture.NO_OVERLAY);
         }
-        float yRot = be.getBlockState().getValue(BossTrophyBlock.FACING).toYRot();
-        TrophyFigure.draw(entity, yRot, partialTick, ps, buffers, light);
+        ps.popPose();
     }
 
     @Override
     public AABB getRenderBoundingBox(BossTrophyBlockEntity be) {
-        return new AABB(be.getBlockPos()).inflate(0.25);
+        return new AABB(be.getBlockPos()).inflate(REACH);
     }
 }

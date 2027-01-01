@@ -1,0 +1,6 @@
+{
+  "geckolib": "block_factorys_bosses:geo/entity/kraken.geo.json",
+  "texture": "block_factorys_bosses:textures/entity/kraken.png",
+  "size": 1.1,
+  "worn": 1.0
+}
